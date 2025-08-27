@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="continue_button_bottom_margin">12dp</dimen>
+    <dimen name="continue_button_horizontal_margin">26dp</dimen>
+    <dimen name="continue_button_width">0dp</dimen>
+    <dimen name="continue_button_text_size_mobile">18sp</dimen>
+    <dimen name="card_padding">8dp</dimen>
+</resources>

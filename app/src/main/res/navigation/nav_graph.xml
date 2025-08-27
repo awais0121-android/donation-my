@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash Screen -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.donation.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_authFragment"
+            app:destination="@id/authFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Authentication Screen -->
+    <fragment
+        android:id="@+id/authFragment"
+        android:name="com.example.donation.AuthFragment"
+        android:label="Authentication"
+        tools:layout="@layout/fragment_auth">
+        <action
+            android:id="@+id/action_authFragment_to_welcomeFragment"
+            app:destination="@id/welcomeFragment"
+            app:popUpTo="@id/authFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Welcome Screen -->
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.donation.WelcomeFragment"
+        android:label="Welcome"
+        tools:layout="@layout/fragment_welcome">
+        <action
+            android:id="@+id/action_welcomeFragment_to_donationFragment"
+            app:destination="@id/donationFragment" />
+        <action
+            android:id="@+id/action_welcomeFragment_to_authFragment"
+            app:destination="@id/authFragment"
+            app:popUpTo="@id/welcomeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Donation Screen -->
+    <fragment
+        android:id="@+id/donationFragment"
+        android:name="com.example.donation.DonationFragment"
+        android:label="Donation"
+        tools:layout="@layout/fragment_donation">
+        <action
+            android:id="@+id/action_donationFragment_to_giftAidFragment"
+            app:destination="@id/giftAidFragment">
+            <argument
+                android:name="donationAmount"
+                app:argType="float" />
+        </action>
+    </fragment>
+
+    <!-- Gift Aid Screen -->
+    <fragment
+        android:id="@+id/giftAidFragment"
+        android:name="com.example.donation.GiftAidFragment"
+        android:label="Gift Aid"
+        tools:layout="@layout/fragment_gift_aid">
+        <argument
+            android:name="donationAmount"
+            app:argType="float" />
+        <action
+            android:id="@+id/action_giftAidFragment_to_paymentFragment"
+            app:destination="@id/paymentFragment" />
+    </fragment>
+
+    <!-- Payment Screen -->
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.example.donation.PaymentFragment"
+        android:label="Payment"
+        tools:layout="@layout/fragment_payment">
+        <argument
+            android:name="donationAmount"
+            app:argType="float" />
+        <action
+            android:id="@+id/action_paymentFragment_to_takePaymentFragment"
+            app:destination="@id/takePaymentFragment" />
+    </fragment>
+
+    <!-- Take Payment Screen (Stripe Terminal) -->
+    <fragment
+        android:id="@+id/takePaymentFragment"
+        android:name="com.example.donation.TakePaymentFragment"
+        android:label="Take Payment"
+        tools:layout="@layout/fragment_take_payment">
+        <argument
+            android:name="donationAmount"
+            app:argType="float" />
+        <action
+            android:id="@+id/action_takePaymentFragment_to_thankYouFragment"
+            app:destination="@id/thankYouFragment"
+            app:popUpTo="@id/welcomeFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Thank You Screen -->
+    <fragment
+        android:id="@+id/thankYouFragment"
+        android:name="com.example.donation.ThankYouFragment"
+        android:label="Thank You"
+        tools:layout="@layout/fragment_thank_you" />
+
+    <!-- Idle Loop Screen -->
+    <fragment
+        android:id="@+id/idleLoopFragment"
+        android:name="com.example.donation.IdleLoopFragment"
+        android:label="Idle Loop">
+        <!-- Navigate to Welcome only if logged in -->
+        <action
+            android:id="@+id/action_idleLoopFragment_to_welcomeFragment"
+            app:destination="@id/welcomeFragment"
+            app:popUpTo="@id/idleLoopFragment"
+            app:popUpToInclusive="true" />
+
+        <!-- Navigate to Auth if not logged in -->
+        <action
+            android:id="@+id/action_idleLoopFragment_to_authFragment"
+            app:destination="@id/authFragment"
+            app:popUpTo="@id/idleLoopFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

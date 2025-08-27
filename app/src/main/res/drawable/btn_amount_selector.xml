@@ -1,0 +1,8 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed -->
+    <item android:state_pressed="true" android:drawable="@color/amount_pressed"/>
+    <!-- Selected -->
+    <item android:state_selected="true" android:drawable="@color/amount_selected"/>
+    <!-- Default -->
+    <item android:drawable="@color/amount_default"/>
+</selector>

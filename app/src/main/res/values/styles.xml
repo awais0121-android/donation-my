@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Donation amount buttons style -->
+    <style name="DonationButtonStyle" parent="Widget.MaterialComponents.Button">
+        <!-- Size -->
+        <item name="android:layout_width">@dimen/_70sdp</item>
+        <item name="android:layout_height">@dimen/_40sdp</item>
+
+        <!-- Background -->
+        <item name="android:background">@drawable/btn_rounded</item>
+        <item name="android:backgroundTint">@null</item> <!-- Remove Android tint -->
+        <item name="backgroundTint">@null</item>         <!-- Remove Material tint -->
+
+        <!-- Text -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+
+        <!-- No elevation overlay (avoids color changes in dark theme) -->
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- Custom dialog style for elegant amount entry -->
+    <style name="CustomDialogStyle" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:background">@drawable/dialog_background</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+    <style name="TransparentDialog" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="AdminMenuItem" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="Theme.MyApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryVariant">@color/logoutRed</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/amount_pressed</item>
+    </style>
+
+</resources>

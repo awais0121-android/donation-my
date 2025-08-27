@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="xe_black">#0D0D0D</color>
+    <color name="xe_white">#FFFFFF</color>
+    <color name="xe_gold">#D4AF37</color>
+    <color name="gold">#e3a94c</color>
+    <color name="xe_blue">#9FD3FF</color>
+    <color name="xe_white_12">#1FFFFFFF</color>
+    <color name="hover_color">#7fd5e6</color>
+    <color name="bg_black">#000000</color>
+    <color name="gold_primary">#E3A94C</color>
+    <color name="amount_default">#64C5D9</color>
+    <color name="amount_pressed">#46AFC4</color>
+    <color name="amount_selected">#3c7f8a</color>
+    <color name="colorSelected">#FF6200EE</color> <!-- Highlight color -->
+    <color name="colorDefault">#FFBB86FC</color> <!-- Default color -->
+    <color name="blue_64c5d8">#64c5d8</color>
+    <color name="grey_d1d5db">#d1d5db</color>
+    <color name="selected_4a90e2">#3c7f8a</color>
+    <color name="gray_light">#B0BEC5</color>
+    <color name="monthly_bg">#1F2833</color>
+    <color name="switch_thumb">#FFC107</color>
+    <color name="switch_track">#757575</color>
+    <color name="donation_amount_bg">#102820</color>
+
+    <!-- Auth Tabs / Buttons -->
+    <color name="btn_active_color">#64c5d8</color>   <!-- selected bg -->
+    <color name="btn_inactive_color">#2f304d</color> <!-- unselected bg -->
+    <color name="text_active_color">#FFFFFF</color>  <!-- selected text -->
+    <color name="text_inactive_color">#2f304d</color> <!-- unselected text -->
+    <color name="logoutRed">#D32F2F</color>
+    <color name="cancelGray">#2f304d</color>
+
+</resources>

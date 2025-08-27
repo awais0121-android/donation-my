@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="120dp"
+    android:viewportWidth="360"
+    android:viewportHeight="120">
+    <!-- soft wave with low opacity to mimic water -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M0,70 C60,30 120,110 180,70 C240,30 300,110 360,70 L360,120 L0,120 Z"/>
+    <!-- a few delicate droplets -->
+    <path android:fillColor="#10FFFFFF"
+        android:pathData="M30,95 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#10FFFFFF"
+        android:pathData="M75,100 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path android:fillColor="#10FFFFFF"
+        android:pathData="M120,98 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#10FFFFFF"
+        android:pathData="M210,102 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path android:fillColor="#10FFFFFF"
+        android:pathData="M300,97 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>

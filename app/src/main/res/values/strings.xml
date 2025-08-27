@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Donation</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="invalid_amount">Invalid amount</string>
+    <string name="simulate_payment">Simulate payment</string>
+    <string name="processing">Processing...</string>
+    <string name="amount_format">£%.2f</string>
+    <string name="tap_to_donate">Tap To Donate</string>
+    <string name="your_support_makes_a_difference">Your support makes a difference</string>
+    <string name="donate_now">Donate Now</string>
+    <string name="choose_amount">Choose Amount</string>
+    <string name="amount_10">£ 10</string>
+    <string name="amount_20">£ 20</string>
+    <string name="amount_30">£ 30</string>
+    <string name="amount_40">£ 40</string>
+    <string name="amount_50">£ 50</string>
+    <string name="custom">Custom</string>
+    <string name="monthly_donation_title">Make this a monthly donation</string>
+    <string name="monthly_donation_subtitle">Help us with regular support</string>
+    <string name="donation_amount_default">Donation amount : £ 0.00</string>
+    <string name="continue_to_payment">Continue to payment</string>
+    <string name="thank_you_message">Thank you for Donation</string>
+    <string name="donation_amount">£ 10.00</string>
+    <string name="xepos_logo_description">The XEPOS company logo.</string>
+    <string name="returning_message">Returning to start in 10 seconds ...</string>
+
+    <!-- Content description for the logo -->
+    <string name="logo">App logo</string>
+</resources>

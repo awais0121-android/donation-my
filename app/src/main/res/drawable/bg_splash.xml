@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep charcoal backdrop -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="800dp"
+                android:centerX="50%"
+                android:centerY="25%"
+                android:startColor="@color/xe_black"
+                android:endColor="#000000"/>
+        </shape>
+    </item>
+</layer-list>
